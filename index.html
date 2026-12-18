@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2A0810">
+  <meta name="robots" content="noindex">
+  <title>Nossa História</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/animations.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/extras.css">
+  <link rel="stylesheet" href="./css/evolucao.css">
+</head>
+<body>
+  <div id="luzes" aria-hidden="true"></div>
+  <button id="musica" class="btn musica" type="button">♪ Música</button>
+  <main>
+    <!-- Módulo 1: abertura -->
+    <header class="hero">
+      <h1>Nossa História</h1>
+      <p class="nomes" id="nomes"></p>
+      <figure class="arco" id="capa"></figure>
+      <p class="script" id="frase"></p>
+    </header>
+    <nav class="chips" aria-label="Seções">
+      <a href="#tempo">Tempo</a><a href="#fotos">Fotos</a><a href="#palavras">Palavras</a><a href="#musicas">Músicas</a><a href="#mural">Mural</a><a href="#cartas-sec">Cartas</a><a href="#quiz">Quiz</a><a href="#vales">Vales</a>
+    </nav>
+    <!-- Módulo 2: cronômetros -->
+    <section class="reveal" id="tempo">
+      <h2>O nosso tempo</h2>
+      <div class="timers" id="timers"></div>
+      <div class="card marco">
+        <p id="marco-texto"></p>
+        <progress id="marco-barra" max="1" value="0" aria-label="Caminho até o próximo mesversário"></progress>
+        <p id="aniversario-texto"></p>
+      </div>
+    </section>
+    <!-- Módulo 3: carrosséis -->
+    <section class="reveal" id="fotos">
+      <h2>Capítulos da Nossa História</h2>
+      <div class="carousel" id="capitulos"></div>
+    </section>
+    <section class="reveal">
+      <h2>Nossos Cliques &amp; Detalhes</h2>
+      <div class="carousel mini" id="cliques"></div>
+    </section>
+    <!-- Módulo 4: cartas e motivos -->
+    <section class="reveal" id="cartas-sec">
+      <h2>Cartas para você</h2>
+      <div id="cartas"></div>
+      <div class="card motivos">
+        <p class="script" id="motivo" aria-live="polite">Motivos pelos quais eu te amo</p>
+        <button class="btn" id="sortear" type="button">Revelar um motivo</button>
+      </div>
+    </section>
+    <section class="reveal" id="palavras">
+      <h2>Palavras para você</h2>
+      <div class="card frases">
+        <div class="abas"><button class="btn ativa" data-aba="amor" type="button">♥ Amor</button><button class="btn" data-aba="forca" type="button">✦ Força</button></div>
+        <p class="script" id="frase-texto" aria-live="polite"></p>
+        <button class="btn" id="outra-frase" type="button">Outra frase</button>
+      </div>
+      <h3 class="sub">Minhas promessas</h3>
+      <ol class="promessas" id="promessas"></ol>
+    </section>
+    <section class="reveal" id="musicas">
+      <h2>Músicas que dedico a você</h2>
+      <ul class="playlist" id="playlist"></ul>
+    </section>
+    <!-- Módulo 5: linha do tempo e surpresa -->
+    <section class="reveal">
+      <h2>Nossa linha do tempo</h2>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+    <div id="evolucao"></div>
+    <section class="reveal final">
+      <button class="btn" id="surpresa" type="button">Tenho uma surpresa ♥</button>
+      <p class="script" id="final" aria-live="polite"></p>
+    </section>
+  </main>
+  <dialog id="lightbox"><img alt=""><p></p><button class="btn" type="button">Fechar</button></dialog>
+  <script src="./js/config.js"></script>
+  <script src="./js/timers.js"></script>
+  <script src="./js/carousel.js"></script>
+  <script src="./js/interactions.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/extras.js"></script>
+  <script src="./js/evolucao.js"></script>
+</body>
+</html>
